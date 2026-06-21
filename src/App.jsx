@@ -23,7 +23,7 @@ function App() {
     <div className="app-container">
       {/* Premium Dark Loading Screen */}
       <div className={`loading-screen ${!loading ? 'fade-out' : ''}`}>
-        <div className="loading-logo">AETHER EV</div>
+        <div className="loading-logo">S15 SILVIA</div>
         <div className="loading-bar-container">
           <div className="loading-bar"></div>
         </div>
